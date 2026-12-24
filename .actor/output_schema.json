@@ -1,0 +1,7 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SaaS Pricing-Page Extraction Output",
+  "properties": {
+    "results": { "type": "string", "title": "Extracted Pricing Snapshots", "template": "{{links.apiDefaultDatasetUrl}}/items" }
+  }
+}

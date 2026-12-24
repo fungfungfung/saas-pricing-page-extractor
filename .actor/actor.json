@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "saas-pricing-page-extractor",
+  "title": "SaaS Pricing-Page & Competitor Offer Extractor (Diff-Ready)",
+  "description": "Fast, zero-browser extractor for SaaS /pricing pages. Extracts structured prices, currency, billing interval, free/enterprise/annual-toggle flags, plan tier headings, and a deterministic SHA-256 pricingHash for automated competitor change monitoring in n8n/Make/CI.",
+  "version": "1.0",
+  "meta": { "templateId": "python-start" },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

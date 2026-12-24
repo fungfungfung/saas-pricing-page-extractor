@@ -1,0 +1,27 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Pricing Snapshots Overview",
+      "transformation": {
+        "fields": ["url", "currencyDetected", "minPrice", "maxPrice", "hasFreeTier", "hasEnterpriseCustom", "hasAnnualToggle", "annualDiscountPct", "planCount", "pricingHash"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "currencyDetected": { "label": "Currency", "format": "text" },
+          "minPrice": { "label": "Min Price", "format": "number" },
+          "maxPrice": { "label": "Max Price", "format": "number" },
+          "hasFreeTier": { "label": "Free Tier", "format": "boolean" },
+          "hasEnterpriseCustom": { "label": "Enterprise", "format": "boolean" },
+          "hasAnnualToggle": { "label": "Annual Toggle", "format": "boolean" },
+          "annualDiscountPct": { "label": "Annual % Off", "format": "number" },
+          "planCount": { "label": "Plans", "format": "number" },
+          "pricingHash": { "label": "Diff Hash", "format": "text" }
+        }
+      }
+    }
+  }
+}

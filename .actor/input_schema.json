@@ -1,0 +1,24 @@
+{
+  "title": "SaaS Pricing-Page Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Pricing Page URLs",
+      "type": "array",
+      "description": "List of public SaaS pricing page URLs to extract structured offers and deterministic pricingHash values for change monitoring.",
+      "editor": "stringList",
+      "default": ["https://linear.app/pricing", "https://vercel.com/pricing"],
+      "prefill": ["https://linear.app/pricing", "https://vercel.com/pricing"]
+    },
+    "timeoutSeconds": {
+      "title": "HTTP Timeout (seconds)",
+      "type": "integer",
+      "description": "Per-request HTTP timeout in seconds when fetching pricing pages.",
+      "minimum": 3,
+      "maximum": 25,
+      "default": 10
+    }
+  },
+  "required": ["urls"]
+}
